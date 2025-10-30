@@ -88,3 +88,15 @@ Importa `postman_collection.json` en Postman para pruebas manuales rápidas.
 - Patrón **Application Factory** para facilitar tests.
 - Base de datos SQLite en archivo `inventario.db` (producción local) y SQLite en memoria en tests/behave.
 - Paginación JSON con `flask-paginate` (+ `get_page_args`), incluyendo metadatos.
+
+
+
+<img width="1850" height="964" alt="behave-report" src="https://github.com/user-attachments/assets/8315f95d-e5da-4066-b5b7-7cdf3d17ab9a" />
+
+<img width="1845" height="806" alt="locus" src="https://github.com/user-attachments/assets/fa3eaf51-98bd-484a-8e89-68adfd99e0cd" />
+
+<img width="1329" height="235" alt="pytest" src="https://github.com/user-attachments/assets/971b1e87-ae2c-4a4a-bce9-095b207bc3e1" />
+
+
+
+
